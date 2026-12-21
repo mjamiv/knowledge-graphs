@@ -21,7 +21,7 @@
     "three-spritetext": "^1.8.2",
     "openai": "^4.28.0",
     "pdfjs-dist": "^4.0.379",
-    "mammoth": "^1.6.0",
+    "mammoth": "^1.12.3",
     "lucide-react": "^0.312.0",
     "zustand": "^4.5.0"
   },
